@@ -1,0 +1,47 @@
+body {
+    font-family: Verdana, geneva, Tahoma, sans-serif;
+    background-color: rgb(156, 192, 174);
+    margin: 20px;
+}
+
+nav {
+    width: 20%;
+    float: left;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    background-color: rgb(156, 192, 174);
+}
+
+.nav a:hover {
+    color: darkgoldenrod;
+}
+
+main {
+    width: 60%;
+    float: left;
+    font-size: large;
+}
+
+header {
+    width: 100%;
+    float: left;
+    text-align: center;
+    margin: 20px;
+}
+
+h1{
+    text-align: center;
+}
+
+h2{
+    text-align: center;
+}
+
+footer{
+    width: 100%;
+    float: left;
+    text-align: center;
+    background-color: rgb(156, 192, 174);
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
